@@ -1,30 +1,43 @@
 <!DOCTYPE html>
-<html>
+
+<html lang="en">
 <head>
-    <title>Marie Ange | Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marie Ange Umutesi | Software Engineering Student</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
 <header>
-    <img src="images/profile.jpg" alt="Marie Ange Profile Picture">
+    <div class="hero">
 
-    <h1>Marie Ange Umutesi</h1>
+```
+    <div class="hero-text">
+        <h1>Marie Ange Umutesi</h1>
 
-    <h2>
-        Software Engineering Student
-    </h2>
+        <h2>Software Engineering Student</h2>
 
-    <p>
-        I build software solutions and I'm passionate about
-        web development, databases, and learning new technologies.
-    </p>
+        <p>
+            I build software solutions and I'm passionate about
+            web development, databases, and learning new technologies.
+        </p>
 
-    <a href="#contact" class="button">Contact Me</a>
-    <div class="availability">
-    🟢 Open to Remote Opportunities
+        <a href="#contact" class="button">Contact Me</a>
+
+        <div class="availability">
+            🟢 Open to Remote Opportunities
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img src="profile.jpg" alt="Marie Ange Profile Picture">
+    </div>
+
 </div>
+```
+
 </header>
 
 <nav>
@@ -36,27 +49,43 @@
 
 <section id="about">
     <h2>About Me</h2>
-    <p>
-        I am a Software Engineering student passionate about technology,
-        software development, and creating solutions through programming.
-        I am currently building my skills in web development, databases,
-        and software engineering practices.
-    </p>
+
+```
+<p>
+    I am a Software Engineering student passionate about technology,
+    software development, and creating solutions through programming.
+</p>
+
+<p>
+    I am currently developing my skills in web development, database
+    management, SQL, PL/SQL, and software engineering practices.
+    I enjoy learning new technologies and applying them through
+    practical projects.
+</p>
+```
+
 </section>
 
 <section id="skills">
     <h2>Skills</h2>
-    <ul>
-        <li>HTML & CSS</li>
-        <li>Java Programming</li>
-        <li>SQL & Database Management</li>
-        <li>Git & GitHub</li>
-    </ul>
+
+```
+<div class="skills-container">
+    <div class="skill">HTML & CSS</div>
+    <div class="skill">Java Programming</div>
+    <div class="skill">SQL & Database Management</div>
+    <div class="skill">Oracle & PL/SQL</div>
+    <div class="skill">Git & GitHub</div>
+    <div class="skill">Web Development</div>
+</div>
+```
+
 </section>
 
 <section id="projects">
     <h2>Projects</h2>
 
+```
 <div class="project">
     <h3>Hospital Database Management System</h3>
 
@@ -78,28 +107,64 @@
     </a>
 </div>
 
-    <div class="project">
-        <h3>Personal Portfolio Website</h3>
+<div class="project">
+    <h3>Personal Portfolio Website</h3>
 
-        <p>
-            A responsive personal portfolio website showcasing my
-            skills, projects, and experience as a Software Engineering
-            student.
-        </p>
+    <p>
+        A responsive personal portfolio website showcasing my
+        skills, projects, and experience as a Software Engineering
+        student.
+    </p>
 
-        <p>
-            <strong>Technologies:</strong>
-            HTML, CSS, Git, GitHub, Vercel
-        </p>
+    <p>
+        <strong>Technologies:</strong>
+        HTML, CSS, Git, GitHub, Vercel
+    </p>
 
-        <a href="https://github.com/Byamushana-Ange-28875/marie_portfolio.git" class="project-button">View Project</a>
-    </div>
+    <a href="https://github.com/Byamushana-Ange-28875/marie_portfolio"
+       class="project-button"
+       target="_blank">
+        View Project
+    </a>
+</div>
+```
 
 </section>
 
 <section id="contact">
-    <h2>Contact</h2>
-    <p>Email: angebyamushana@gmail.com</p>
+    <h2>Contact Me</h2>
+
+```
+<div class="contact-info">
+
+    <p>
+        📧
+        <strong>Email:</strong>
+        <a href="mailto:angebyamushana@gmail.com">
+            angebyamushana@gmail.com
+        </a>
+    </p>
+
+    <p>
+        📱
+        <strong>Phone:</strong>
+        <a href="tel:+250786565390">
+            +250 786 565 390
+        </a>
+    </p>
+
+    <p>
+        💼
+        <strong>LinkedIn:</strong>
+        <a href="https://www.linkedin.com/in/byamushana-ange-912279391"
+           target="_blank">
+            LinkedIn Profile
+        </a>
+    </p>
+
+</div>
+```
+
 </section>
 
 </body>
