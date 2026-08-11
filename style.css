@@ -288,44 +288,6 @@ body {
     text-decoration: underline;
 }
 
-.section-intro {
-    color: #9ea3ae;
-    max-width: 650px;
-    margin-top: -20px;
-    margin-bottom: 35px;
-}
-
-.certificates-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-.certificate-card {
-    padding: 30px;
-    border: 1px solid #333845;
-    border-radius: 10px;
-    background-color: #171b25;
-}
-
-.certificate-icon {
-    font-size: 30px;
-    margin-bottom: 15px;
-}
-
-.certificate-card h3 {
-    color: #ffffff;
-}
-
-.certificate-card p {
-    color: #9ea3ae;
-}
-
-.certificate-card a {
-    color: #d6b477;
-    text-decoration: none;
-    font-size: 14px;
-}
 
 .contact-container {
     display: grid;
