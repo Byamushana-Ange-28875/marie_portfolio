@@ -1,171 +1,449 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Marie Ange Umutesi | Software Engineering Student</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<header>
-    <div class="hero">
+<!-- NAVIGATION -->
+<nav class="navbar">
+
+    <div class="logo">
+        MA
+    </div>
+
+    <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+</nav>
 
 
-    <div class="hero-text">
-        <h1>Marie Ange Umutesi</h1>
+<!-- HERO -->
+<header class="hero">
 
-        <h2>Software Engineering Student</h2>
+    <div class="hero-content">
 
-        <p>
-            I build software solutions and I'm passionate about
-            web development, databases, and learning new technologies.
-        </p>
+        <div class="hero-text">
 
-        <a href="#contact" class="button">Contact Me</a>
+            <p class="intro">Hello, I'm</p>
 
-        <div class="availability">
-            🟢 Open to Remote Opportunities
+            <h1>Marie Ange<br>Umutesi</h1>
+
+            <h2>Software Engineering Student</h2>
+
+            <p class="hero-description">
+                I build software solutions and I'm passionate about
+                web development, databases, and learning new technologies.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#contact" class="primary-button">
+                    Contact Me
+                </a>
+
+                <a href="#projects" class="secondary-button">
+                    View My Work
+                </a>
+
+            </div>
+
+            <div class="availability">
+                🟢 Open to Remote Opportunities
+            </div>
+
         </div>
+
+
+        <div class="hero-image">
+
+            <!-- KEEP YOUR EXISTING PROFILE PICTURE -->
+            <!-- Replace YOUR-FILENAME with the actual filename
+                 inside your "image" folder -->
+
+            <img src="image/YOUR-FILENAME.jpg"
+                 alt="Marie Ange Profile Picture">
+
+        </div>
+
     </div>
-
-    <div class="hero-image">
-        <img src="images/profile.jpg" alt="Marie Ange Profile Picture">
-    </div>
-
-</div>
-
 
 </header>
 
-<nav>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-</nav>
 
-<section id="about">
-    <h2>About Me</h2>
+<!-- ABOUT -->
+<section id="about" class="section">
 
+    <div class="section-title">
+        <span>01</span>
+        <h2>About Me</h2>
+    </div>
 
-<p>
-    I am a Software Engineering student passionate about technology,
-    software development, and creating solutions through programming.
-</p>
+    <div class="about-content">
 
-<p>
-    I am currently developing my skills in web development, database
-    management, SQL, PL/SQL, and software engineering practices.
-    I enjoy learning new technologies and applying them through
-    practical projects.
-</p>
+        <div class="about-text">
 
+            <p>
+                I am a Software Engineering student passionate about
+                technology, software development, and creating solutions
+                through programming.
+            </p>
 
-</section>
+            <p>
+                I am currently developing my skills in web development,
+                database management, SQL, PL/SQL, Java, and software
+                engineering practices.
+            </p>
 
-<section id="skills">
-    <h2>Skills</h2>
+            <p>
+                I enjoy learning new technologies and turning what I learn
+                into practical projects that solve real problems.
+            </p>
 
+        </div>
 
-<div class="skills-container">
-    <div class="skill">HTML & CSS</div>
-    <div class="skill">Java Programming</div>
-    <div class="skill">SQL & Database Management</div>
-    <div class="skill">Oracle & PL/SQL</div>
-    <div class="skill">Git & GitHub</div>
-    <div class="skill">Web Development</div>
-</div>
+        <div class="about-highlight">
 
+            <div>
+                <strong>Software</strong>
+                <span>Engineering</span>
+            </div>
 
-</section>
+            <div>
+                <strong>Web</strong>
+                <span>Development</span>
+            </div>
 
-<section id="projects">
-    <h2>Projects</h2>
+            <div>
+                <strong>Database</strong>
+                <span>Management</span>
+            </div>
 
+        </div>
 
-<div class="project">
-    <h3>Hospital Database Management System</h3>
-
-    <p>
-        A database management system designed to manage hospital
-        information including patients, doctors, appointments,
-        prescriptions, and billing.
-    </p>
-
-    <p>
-        <strong>Technologies:</strong>
-        Oracle Database, SQL, PL/SQL
-    </p>
-
-    <a href="https://github.com/Byamushana-Ange-28875/hospital-management-database.git"
-       class="project-button"
-       target="_blank">
-        View Project
-    </a>
-</div>
-
-<div class="project">
-    <h3>Personal Portfolio Website</h3>
-
-    <p>
-        A responsive personal portfolio website showcasing my
-        skills, projects, and experience as a Software Engineering
-        student.
-    </p>
-
-    <p>
-        <strong>Technologies:</strong>
-        HTML, CSS, Git, GitHub, Vercel
-    </p>
-
-    <a href="https://github.com/Byamushana-Ange-28875/marie_portfolio"
-       class="project-button"
-       target="_blank">
-        View Project
-    </a>
-</div>
-
+    </div>
 
 </section>
 
-<section id="contact">
-    <h2>Contact Me</h2>
+
+<!-- SKILLS -->
+<section id="skills" class="section dark-section">
+
+    <div class="section-title">
+        <span>02</span>
+        <h2>Skills</h2>
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <h3>HTML & CSS</h3>
+            <p>Web structure and responsive styling</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Java</h3>
+            <p>Object-oriented programming</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>SQL</h3>
+            <p>Database queries and management</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Oracle & PL/SQL</h3>
+            <p>Database development and programming</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Git & GitHub</h3>
+            <p>Version control and project management</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Web Development</h3>
+            <p>Building responsive websites</p>
+        </div>
+
+    </div>
+
+</section>
 
 
-<div class="contact-info">
+<!-- PROJECTS -->
+<section id="projects" class="section">
 
-    <p>
-        📧
-        <strong>Email:</strong>
-        <a href="mailto:angebyamushana@gmail.com">
-            angebyamushana@gmail.com
-        </a>
+    <div class="section-title">
+        <span>03</span>
+        <h2>Projects</h2>
+    </div>
+
+
+    <div class="projects-grid">
+
+        <!-- HOSPITAL PROJECT -->
+
+        <div class="project-card">
+
+            <div class="project-number">
+                01
+            </div>
+
+            <h3>Hospital Database Management System</h3>
+
+            <p>
+                A database management system designed to manage hospital
+                information including patients, doctors, appointments,
+                prescriptions, billing, appointment history, and
+                doctor specializations.
+            </p>
+
+            <div class="technology-list">
+                <span>Oracle</span>
+                <span>SQL</span>
+                <span>PL/SQL</span>
+            </div>
+
+            <a href="https://github.com/Byamushana-Ange-28875/hospital-management-database.git"
+               class="project-link"
+               target="_blank">
+                View Project →
+            </a>
+
+        </div>
+
+
+        <!-- WEB DESIGN PROJECT -->
+
+        <div class="project-card">
+
+            <div class="project-number">
+                02
+            </div>
+
+            <h3>Personal Portfolio Website</h3>
+
+            <p>
+                A responsive personal portfolio website designed to
+                showcase my skills, projects, certificates, and
+                experience as a Software Engineering student.
+            </p>
+
+            <div class="technology-list">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>Vercel</span>
+            </div>
+
+            <a href="https://github.com/Byamushana-Ange-28875/marie_portfolio"
+               class="project-link"
+               target="_blank">
+                View Project →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CERTIFICATES -->
+<section id="certificates" class="section dark-section">
+
+    <div class="section-title">
+        <span>04</span>
+        <h2>Certificates</h2>
+    </div>
+
+    <p class="section-intro">
+        Certificates and courses I have completed as I continue
+        developing my technical and professional skills.
     </p>
 
-    <p>
-        📱
-        <strong>Phone:</strong>
-        <a href="tel:+250786565390">
-            +250 786 565 390
-        </a>
-    </p>
+
+    <div class="certificates-grid">
+
+        <!-- CERTIFICATE 1 -->
+
+        <div class="certificate-card">
+
+            <div class="certificate-icon">
+                🎓
+            </div>
+
+            <h3>Certificate Name</h3>
+
+            <p>
+                Issuing Organization
+            </p>
+
+            <a href="#" target="_blank">
+                View Certificate →
+            </a>
+
+        </div>
+
+
+        <!-- CERTIFICATE 2 -->
+
+        <div class="certificate-card">
+
+            <div class="certificate-icon">
+                🎓
+            </div>
+
+            <h3>Certificate Name</h3>
+
+            <p>
+                Issuing Organization
+            </p>
+
+            <a href="#" target="_blank">
+                View Certificate →
+            </a>
+
+        </div>
+
+
+        <!-- CERTIFICATE 3 -->
+
+        <div class="certificate-card">
+
+            <div class="certificate-icon">
+                🎓
+            </div>
+
+            <h3>Certificate Name</h3>
+
+            <p>
+                Issuing Organization
+            </p>
+
+            <a href="#" target="_blank">
+                View Certificate →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="section contact-section">
+
+    <div class="section-title">
+        <span>05</span>
+        <h2>Contact Me</h2>
+    </div>
+
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <h3>Let's connect.</h3>
+
+            <p>
+                I'm open to opportunities, collaborations, and
+                conversations about technology and software development.
+            </p>
+
+            <div class="contact-item">
+
+                <span>EMAIL</span>
+
+                <a href="mailto:angebyamushana@gmail.com">
+                    angebyamushana@gmail.com
+                </a>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <span>PHONE</span>
+
+                <a href="tel:+250786565390">
+                    +250 786 565 390
+                </a>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <span>LINKEDIN</span>
+
+                <a href="https://www.linkedin.com/in/byamushana-ange-912279391"
+                   target="_blank">
+                    LinkedIn Profile
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="contact-box">
+
+            <p>
+                Interested in working together?
+            </p>
+
+            <a href="mailto:angebyamushana@gmail.com"
+               class="primary-button">
+                Send Me an Email
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="footer-logo">
+        MA
+    </div>
 
     <p>
-        💼
-        <strong>LinkedIn:</strong>
+        © 2026 Marie Ange Umutesi. All rights reserved.
+    </p>
+
+    <div class="footer-links">
+
         <a href="https://www.linkedin.com/in/byamushana-ange-912279391"
            target="_blank">
-            LinkedIn Profile
+            LinkedIn
         </a>
-    </p>
 
-</div>
+        <a href="mailto:angebyamushana@gmail.com">
+            Email
+        </a>
 
+    </div>
 
-</section>
+</footer>
 
 </body>
 </html>
